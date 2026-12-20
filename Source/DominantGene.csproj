@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	
+	
+	<PropertyGroup>
+	  <Configurations>Debug;Release;Default</Configurations>
+	  <TargetFramework>net10.0</TargetFramework>
+	</PropertyGroup>
+	
+	
+	<ItemGroup>
+	  <Reference Include="0Harmony">
+	    <HintPath>F:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Assembly-CSharp">
+	    <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Assembly-CSharp.dll</HintPath>
+	  </Reference>
+	  <Reference Include="HarmonyMod">
+	    <HintPath>F:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\HarmonyMod.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="HarmonyLib" />
+	</ItemGroup>
+	
+</Project>

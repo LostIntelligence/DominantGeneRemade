@@ -1,8 +1,15 @@
 using static DominantGene.Extensions;
 
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
 namespace DominantGene;
 
-[StaticConstructorOnStartup, Harmony]
+[Verse.StaticConstructorOnStartup, Harmony]
 public static class Patches
 {
     private static int parentID;

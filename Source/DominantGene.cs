@@ -1,4 +1,7 @@
-﻿namespace DominantGene;
+﻿using RimWorld;
+using Verse;
+
+namespace DominantGene;
 
 public class DominantGene : Gene
 {

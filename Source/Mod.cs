@@ -1,5 +1,9 @@
 global using Mod = DominantGene.Mod;
 
+using System;
+using RimWorld;
+using Verse;
+
 namespace DominantGene;
 
 public sealed class Mod : Verse.Mod

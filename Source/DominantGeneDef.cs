@@ -1,4 +1,7 @@
-﻿namespace DominantGene;
+﻿using RimWorld;
+using Verse;
+
+namespace DominantGene;
 
 partial class Definitions
 {
